@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+scipy>=1.11
+pyyaml>=6.0
+matplotlib>=3.8
+torch>=2.2          # CPU build is fine: pip install torch --index-url https://download.pytorch.org/whl/cpu
+openpyxl>=3.1       # BABE ships as .xlsx
+datasets>=2.18      # optional: only if loading from Hugging Face instead of local files
+nltk>=3.8           # optional: only if preprocess.tokenizer = nltk

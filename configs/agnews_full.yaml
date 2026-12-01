@@ -1,0 +1,6 @@
+# Phase 1, condition C: AG News, headline + description
+experiment: agnews_full
+data:
+  dataset: ag_news
+  input: title_description
+  strip_source_tags: false

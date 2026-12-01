@@ -1,0 +1,8 @@
+# Phase 2: Fake and Real News, scrubbed headlines (main RQ2 headline result)
+experiment: fakereal_clean_title
+data:
+  dataset: fake_real
+  input: title
+  clean: true                  # strip Reuters datelines, image credits, URLs, handles
+  scrub_media_tags: false      # true also strips "(VIDEO)", "WATCH:" etc.
+  test_size: 0.2

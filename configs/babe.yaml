@@ -1,0 +1,13 @@
+# Phase 3: BABE biased vs. non-biased sentences
+experiment: babe
+data:
+  dataset: babe
+  test_size: 0.2
+  group_split: false           # true = sentences from one article (news_link) stay on one side
+  # file: final_labels_SG2.xlsx   # pick a specific file in data/raw/babe/
+features:
+  min_df: 1
+tune:
+  subsample: null
+eval:
+  full_cv: true                # small data: also report 5-fold CV mean +/- std

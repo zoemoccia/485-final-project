@@ -1,0 +1,6 @@
+# Phase 1, condition A: AG News, headline only
+experiment: agnews_title
+data:
+  dataset: ag_news
+  input: title                 # title | description | title_description
+  strip_source_tags: false     # true for the source-tag check

@@ -1,0 +1,8 @@
+# Phase 2: Fake and Real News, scrubbed article body (main RQ2 full-text result)
+experiment: fakereal_clean_text
+data:
+  dataset: fake_real
+  input: text
+  clean: true
+  scrub_media_tags: false
+  test_size: 0.2

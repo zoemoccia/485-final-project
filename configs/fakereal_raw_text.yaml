@@ -1,0 +1,7 @@
+# Phase 2: Fake and Real News, uncleaned article body (shortcut ceiling)
+experiment: fakereal_raw_text
+data:
+  dataset: fake_real
+  input: text
+  clean: false
+  test_size: 0.2

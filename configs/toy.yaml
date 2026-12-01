@@ -1,0 +1,15 @@
+# Smoke test on SYNTHETIC AG-News-shaped data (scripts/make_toy_data.py). Not real news.
+experiment: toy_smoke_test
+data:
+  dataset: csv
+  path: data/raw/toy/toy_agnews.csv
+  input: title_description
+  fields:
+    title: [title]
+    description: [description]
+    title_description: [title, description]
+  label_names: [World, Sports, Business, Sci/Tech]
+tune:
+  cv_folds: 3
+eval:
+  bootstrap: 200

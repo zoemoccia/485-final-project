@@ -1,0 +1,7 @@
+# Phase 2: Fake and Real News, uncleaned headlines
+experiment: fakereal_raw_title
+data:
+  dataset: fake_real
+  input: title                 # title | text | title_text
+  clean: false
+  test_size: 0.2
